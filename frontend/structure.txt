@@ -1,0 +1,12 @@
+frontend/
+├── lib/
+│   ├── main.dart
+│   ├── models/
+│   │   └── item.dart
+│   ├── services/
+│   │   └── api_service.dart
+│   └── widgets/
+│       └── item_list.dart
+├── pubspec.yaml
+└── web/
+    └── index.html (for CORS in web)
